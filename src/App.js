@@ -1,25 +1,12 @@
-import logo from './logo.svg';
-import './App.css';
-
+// React 컴포넌트의 기본 구조
+// 함수형 컴포넌트는 함수를 정의하고 JSX를 반환합니다
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <h1>Hello world</h1>
     </div>
   );
 }
 
+// 컴포넌트를 다른 파일에서 사용할 수 있도록 내보냅니다
 export default App;
